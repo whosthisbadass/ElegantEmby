@@ -1,4 +1,4 @@
-/* Import after theme.css to restore inset progress bars. */
+/* Import after theme.css to restore inset progress bars (default since v0.1.13). */
 html:not(.layout-tv) .cardImageContainer .itemProgressBar {
  margin:0 var(--ee-card-control-inset) var(--ee-card-control-inset)!important;
  width:auto!important;inset:auto 0 0!important;border-radius:var(--ee-radius-lg)!important;

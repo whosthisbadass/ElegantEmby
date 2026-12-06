@@ -1,6 +1,44 @@
-@media(hover:hover) and (pointer:fine){
- html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary{position:absolute;inset:auto auto .65em .65em;transform:none;font-size:1.5em;background:var(--ee-play);color:var(--ee-inverse);border-radius:50%;}
- html:not(.layout-tv) .cardOverlayContainer button[is="emby-ratingbutton"]{display:var(--ee-card-favorite-display);}
- html:not(.layout-tv) .cardOverlayContainer button[is="emby-playstatebutton"]{display:var(--ee-card-watched-display);}
+/* Desktop hover controls; preserve Emby's native actions and touch layout. */
+@media (hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary {
+  position:absolute!important;inset:50% auto auto 50%!important;
+  transform:translate(-50%,-50%)!important;
+  width:var(--ee-card-play-size);height:var(--ee-card-play-size);
+  min-width:var(--ee-card-play-size);min-height:var(--ee-card-play-size);
+  display:inline-flex;align-items:center;justify-content:center;
+  box-sizing:border-box;padding:0;border-radius:50%!important;
+  background:var(--ee-card-play-bg)!important;color:var(--ee-card-play-color)!important;
+  border:1px solid var(--ee-card-play-color);font-size:1.45rem!important;
+  box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:2;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary:hover {
+  background:var(--ee-card-play-hover-bg)!important;color:var(--ee-card-play-hover-color)!important;
+  border-color:var(--ee-card-play-hover-bg);
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary:focus-visible {
+  outline:2px solid var(--ee-accent);outline-offset:2px;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br {
+  bottom:calc(var(--ee-card-control-inset) + var(--ee-card-progress-height) + .25rem);
+  right:var(--ee-card-control-inset);top:auto;gap:.25rem;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton {
+  background:var(--ee-card-secondary-bg)!important;color:var(--ee-card-secondary-color)!important;
+  border-radius:50%;width:var(--ee-card-secondary-size);height:var(--ee-card-secondary-size);
+  min-width:var(--ee-card-secondary-size);padding:0;box-sizing:border-box;
+  text-shadow:0 1px 4px #000;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton:hover {
+  background:var(--ee-accent)!important;color:var(--ee-inverse)!important;
+ }
+ html:not(.layout-tv) .cardOverlayContainer button[is="emby-ratingbutton"] {display:var(--ee-card-favorite-display);}
+ html:not(.layout-tv) .cardOverlayContainer button[is="emby-playstatebutton"] {display:var(--ee-card-watched-display);}
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer {
+  top:var(--ee-card-control-inset);left:var(--ee-card-control-inset);
+  border-radius:var(--ee-radius-xs);z-index:2;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer .checkboxLabel:before {
+  border-radius:var(--ee-radius-xs);
+ }
 }
-html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br {bottom:var(--ee-card-control-inset);right:var(--ee-card-control-inset);}
+/* Leave native multi-select state and checked indicators intact. */

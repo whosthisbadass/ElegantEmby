@@ -22,7 +22,7 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.12"; }
+:root { --ee-version: "0.1.13"; }
 
 :root {
  --ee-detail-director-display: none;
@@ -67,4 +67,15 @@
  --ee-card-indicator-opacity:.8;
  --ee-card-progress-height:5px;
  --ee-card-overlay-opacity:.25;
+}
+
+:root {
+ --ee-card-play-size:3.35rem;
+ --ee-card-play-bg:rgba(0,0,0,.62);
+ --ee-card-play-color:var(--ee-contrast);
+ --ee-card-play-hover-bg:var(--ee-accent);
+ --ee-card-play-hover-color:var(--ee-inverse);
+ --ee-card-secondary-bg:transparent;
+ --ee-card-secondary-color:var(--ee-contrast);
+ --ee-card-secondary-size:2rem;
 }

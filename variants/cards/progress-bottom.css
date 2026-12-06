@@ -1,0 +1,7 @@
+/* Optional legacy bottom-edge treatment; import after theme.css. Native card padding may leave a small gap. */
+html:not(.layout-tv) .cardImageContainer .itemProgressBar {
+ margin:0!important;inset:auto 0 0!important;width:100%!important;
+ height:var(--ee-card-progress-height)!important;min-height:var(--ee-card-progress-height)!important;
+ border-radius:0!important;background:rgba(0,0,0,.55)!important;
+}
+html:not(.layout-tv) .cardImageContainer .itemProgressBarForeground {border-radius:0!important;}

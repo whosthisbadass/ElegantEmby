@@ -5,13 +5,13 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings an OLED grayscale palette with green accents, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.12 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.13 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
 - True black backgrounds, grayscale surfaces, green accents and four-corner grayscale homepage gradients.
 - Inter typography, rounded navigation and translucent surfaces.
-- Corner-attached card indicators, subtle accent hover glow, bottom-edge progress bars, artwork-first movie and series detail pages, and optional cast portraits.
+- Corner-attached card indicators, subtle accent hover glow, floating progress bars, centered playback controls, artwork-first movie and series detail pages, and optional cast portraits.
 - Consistent styling for libraries, search, dialogs, forms, playback and administration.
 - Centralized CSS variables and independent component stylesheets.
 - No JavaScript, server plugin, build step or runtime dependency on another theme.
@@ -66,6 +66,8 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 | `--ee-card-hover-outline` | `var(--ee-accent)` | Card hover outline |
 | `--ee-card-glow-strength` | `35%` | Hover glow intensity |
 | `--ee-card-glow-radius` | `12px` | Hover glow radius |
+| `--ee-card-play-size` | `3.35rem` | Centered playback control size |
+| `--ee-card-secondary-size` | `2rem` | Secondary overlay control size |
 | `--ee-card-progress-height` | `5px` | Artwork progress height |
 | `--ee-detail-gap` | `1.5rem` | Detail section spacing |
 | `--ee-person-radius` | `50%` | Cast portrait radius |
@@ -79,7 +81,7 @@ Video details now use full-height cinematic artwork and a simplified primary lay
 
 Episode artwork scrolls with the page; native series art is disabled on landscape detail pages, with black as the missing-image fallback. Movie and series artwork uses CSS scroll-driven animation where supported, and solid secondary sections otherwise. The non-detail shell uses an Embymalism-inspired four-corner grayscale root gradient, a separate translucent black overlay and masked top-right native artwork. The zoom animation respects reduced-motion settings; artwork retains a configurable blur (`--ee-home-art-blur`, default 8px) even with reduced motion. Adjust `--ee-home-shade-top` and `--ee-home-shade-bottom` (defaults .45 and .50), `--ee-home-art-width` (50%), `--ee-home-art-height` (68%), and `--ee-home-art-duration` (8s).
 
-To use floating progress instead of the default bottom-edge style, import `variants/cards/progress-floating.css` after `theme.css` (use the same commit or tag for both imports).
+To use the optional legacy bottom-edge progress style instead of the default floating style, import `variants/cards/progress-bottom.css` after `theme.css` (use the same commit or tag for both imports).
 
 See [core/tokens.css](core/tokens.css) and [palettes/oled.css](palettes/oled.css) for the complete definitions.
 
