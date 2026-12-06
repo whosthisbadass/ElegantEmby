@@ -24,8 +24,7 @@ html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-con
 
 
 html:not(.layout-tv) {background:var(--ee-bg)!important;}
-/* Non-detail shell: Embymalism-inspired four-corner gradient, no rotating artwork. */
+/* Keep native artwork below the translucent four-corner gradient. */
 html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer:not(.backgroundContainer-transparent) {
  background:var(--ee-shell-background)!important;
 }
-html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer {visibility:hidden!important;}
