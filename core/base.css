@@ -24,5 +24,8 @@ html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-con
 
 
 html:not(.layout-tv) {background:var(--ee-bg)!important;}
-/* Leave native homepage backdrop behavior enabled. */
-html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {background:linear-gradient(to bottom,rgba(0,0,0,.38),rgba(0,0,0,.88))!important;}
+/* Non-detail shell: Embymalism-inspired four-corner gradient, no rotating artwork. */
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer:not(.backgroundContainer-transparent) {
+ background:var(--ee-shell-background)!important;
+}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer {visibility:hidden!important;}

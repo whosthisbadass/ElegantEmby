@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.6 — experimental */
+/* ElegantEmby 0.1.7 — experimental */
 :root {
  --ee-bg: #000000; --ee-bg-raised: #151515; --ee-surface: #292929;
  --ee-drawer: rgba(20,20,20,.9); --ee-header: rgba(20,20,20,.8);
@@ -18,7 +18,12 @@
  --ee-shell-glow-tr: transparent;
  --ee-shell-glow-bl: transparent;
  --ee-shell-glow-br: transparent;
- --ee-shell-background: #000;
+ --ee-shell-background:
+  radial-gradient(circle at 0% 100%, color-mix(in srgb,var(--ee-surface) 55%,transparent) 0%, color-mix(in srgb,var(--ee-surface) 4.3%,transparent) 70%, transparent 80%),
+  radial-gradient(circle at 100% 100%, color-mix(in srgb,var(--ee-bg-raised) 55%,transparent) 0%, color-mix(in srgb,var(--ee-surface) 4.3%,transparent) 70%, transparent 80%),
+  radial-gradient(circle at 100% 0%, color-mix(in srgb,var(--ee-surface) 55%,transparent) 0%, color-mix(in srgb,var(--ee-surface) 4.3%,transparent) 70%, transparent 80%),
+  radial-gradient(circle at 0% 0%, color-mix(in srgb,var(--ee-border) 55%,transparent) 0%, color-mix(in srgb,var(--ee-surface) 4.3%,transparent) 70%, transparent 80%),
+  var(--ee-bg);
  --ee-docked-drawer: rgba(0,0,0,.28);
  --ee-nav-selected-icon: var(--ee-accent-hover);
 }
