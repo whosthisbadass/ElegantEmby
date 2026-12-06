@@ -1,19 +1,140 @@
-# ElegantEmby 0.1.0 (experimental)
+# ElegantEmby
 
-Original, modular CSS implementation inspired by ElegantFin's visual language; Emby selectors informed by Embymalism 4.10.3.0. No runtime import of either project. No JavaScript. Targets self-hosted Emby Web 4.10.x, not native clients. Dark mode only; TV layout excluded where the root class is present.
+A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin](https://github.com/lscambo13/ElegantFin) and informed by the Emby-specific styling of [Embymalism](https://github.com/v1rusnl/Embymalism).
 
-## Install
-Host this entire directory on a static HTTPS server accessible to your browser (or push it to your own public GitHub repository and use jsDelivr). Preserve paths. In Emby Dashboard > General > Custom CSS, back up existing CSS and temporarily remove other themes. Paste `@import url("https://YOUR-HOST/ElegantEmby/theme.css");` as the first line, save and hard refresh. Replace the example hostname with your own. For GitHub, use `https://cdn.jsdelivr.net/gh/OWNER/REPO@TAG/theme.css`. No build step. Inter is loaded from Google Fonts; system font fallback is provided. For offline use remove the font import or host Inter yourself.
+ElegantEmby brings a muted slate palette, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
-## Customize
-Add CSS after all imports, e.g. `:root { --ee-card-scale: 1; --ee-accent: #52b54b; }`. Palette files should only define semantic colors. Future variants can be imported after theme.css. Keep native control geometry unless verified against the actual DOM.
+> [!NOTE]
+> **v0.1.0 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
-## Validation status
-CSS syntax and relative import checks only; no live Emby instance was available. Header, card hover placement, portrait crop and detail backdrop are provisional. Test desktop and mobile, keyboard navigation, virtualized scrolling, dialogs, login, movie/series/episode details and player. In particular, check that moving the card play control does not overlap menus and that artwork masks do not affect unrelated pages. Native navigation hierarchy is preserved. No plugin-specific changes in this version. Rollback: restore your previous Custom CSS.
+## Features
 
-## References
-- https://github.com/v1rusnl/Embymalism/blob/main/Embymalism.css
-- https://github.com/lscambo13/ElegantFin/blob/main/Theme/ElegantFin-theme-v26.09.05.css
-- https://github.com/mihaif7/elegantfin-jf12/blob/main/Theme/ElegantFin-jf12-modern-latest.css
+- Slate backgrounds, indigo accents and neutral playback controls.
+- Inter typography, rounded navigation and translucent surfaces.
+- Refined posters, hover controls, media details and cast portraits.
+- Consistent styling for libraries, search, dialogs, forms, playback and administration.
+- Centralized CSS variables and independent component stylesheets.
+- No JavaScript, server plugin, build step or runtime dependency on another theme.
 
-No upstream stylesheet was copied wholesale. Review upstream licensing and attribution before public distribution; no license selection has been made for this prototype.
+## Installation
+
+1. Open your self-hosted Emby Web client as an administrator.
+2. Navigate to **Dashboard → General → Custom CSS**.
+3. Back up your existing custom CSS and remove conflicting theme imports.
+4. Paste the following CSS, save, and refresh the client.
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/whosthisbadass/ElegantEmby@main/theme.css");
+```
+
+The entry point automatically imports the default palette and all component stylesheets. No additional installation is required.
+
+The `main` branch tracks development and may change. For reproducible installations, replace `main` with a specific commit SHA or published release tag when available.
+
+### Self-hosting
+
+Host the repository on a static HTTPS server, preserving its directory structure, and import its `theme.css` using your own URL. Inter is loaded from Google Fonts by default; you can remove the font import or host the font locally for offline use.
+
+## Customization
+
+ElegantEmby is designed to be customized through CSS variables. Add overrides **after all imports** in Emby's Custom CSS field.
+
+```css
+@import url("https://cdn.jsdelivr.net/gh/whosthisbadass/ElegantEmby@main/theme.css");
+
+:root {
+    --ee-accent: #52b54b;
+    --ee-card-scale: 1.02;
+    --ee-card-radius: 0.75em;
+    --ee-card-favorite-display: block;
+    --ee-card-watched-display: block;
+}
+```
+
+### Design tokens
+
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `--ee-bg` | `#111827` | Base background |
+| `--ee-bg-raised` | `#1d2635` | Raised background |
+| `--ee-surface` | `#384252` | Component surface |
+| `--ee-accent` | `#5d55e7` | Primary accent |
+| `--ee-text` | `#d1d5db` | Primary text |
+| `--ee-font` | Inter | Font family |
+| `--ee-card-radius` | `0.5em` | Card corner radius |
+| `--ee-card-scale` | `1.01` | Card hover scale |
+| `--ee-card-outline` | `#fff` | Card hover outline |
+| `--ee-detail-gap` | `1.5rem` | Detail section spacing |
+| `--ee-person-radius` | `50%` | Cast portrait radius |
+| `--ee-progress-height` | `0.35em` | Progress indicator height |
+
+See [core/tokens.css](core/tokens.css) and [palettes/elegant.css](palettes/elegant.css) for the complete definitions.
+
+## Project structure
+
+```text
+ElegantEmby/
+├── theme.css
+├── core/
+│   ├── tokens.css
+│   ├── base.css
+│   ├── typography.css
+│   └── icons.css
+├── palettes/
+│   └── elegant.css
+└── components/
+    ├── header.css
+    ├── navigation.css
+    ├── sidebar.css
+    ├── homepage.css
+    ├── library.css
+    ├── cards.css
+    ├── details.css
+    ├── episodes.css
+    ├── people.css
+    ├── dialogs.css
+    ├── forms.css
+    ├── search.css
+    ├── player.css
+    ├── music.css
+    ├── dashboard.css
+    ├── login.css
+    └── responsive.css
+```
+
+The entry point is an import manifest, not a compiled bundle. Each component owns its styling and consumes shared design tokens. Future palettes and component variants will be distributed as optional imports loaded after the default theme, allowing users to mix and match without maintaining separate full themes.
+
+## Compatibility
+
+| Client | Status |
+| --- | --- |
+| Self-hosted Emby Web 4.10.x | Target platform; experimental |
+| Mobile browser / PWA | Responsive styling included; testing pending |
+| Native mobile and desktop apps | Not supported or verified |
+| Native TV clients | Not supported |
+| Light mode | Not supported in this version |
+
+The theme preserves Emby's native navigation and avoids replacing virtual scrolling or application logic. CSS syntax and relative imports were checked during initial development; live rendering, keyboard and touch interaction, card controls, and media detail layouts still require testing.
+
+If you encounter a problem, remove the theme import and restore your previous Custom CSS. When [reporting an issue](https://github.com/whosthisbadass/ElegantEmby/issues), include your Emby version, browser, viewport size, affected page and a screenshot if possible.
+
+## Roadmap
+
+- [ ] Validate and refine the default theme on desktop and mobile.
+- [ ] Improve visual parity with ElegantFin.
+- [ ] Add alternative color palettes.
+- [ ] Add optional card, detail-page and navigation variants.
+- [ ] Add independent styling for compatible Emby plugins.
+- [ ] Explore a static CSS configuration generator.
+
+## Credits
+
+- [ElegantFin](https://github.com/lscambo13/ElegantFin) — visual design reference.
+- [ElegantFin JF12](https://github.com/mihaif7/elegantfin-jf12) — Modern layout and component design reference.
+- [Embymalism](https://github.com/v1rusnl/Embymalism) — Emby selector and compatibility reference.
+
+ElegantEmby is an independent theme and is not affiliated with Emby or Jellyfin. Neither reference theme is imported at runtime.
+
+## License
+
+A distribution license has not yet been selected. Review upstream licensing and attribution requirements before redistributing derivative work.
