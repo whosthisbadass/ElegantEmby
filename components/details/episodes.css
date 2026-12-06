@@ -34,8 +34,10 @@ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([
  html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop:not(.hide) {display:flex!important;}
 }
 
-/* Suppress underlying series art only if the episode has a detectable image.
-   Keep the native backdrop as fallback for missing or unrecognized artwork. */
-html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer > .detailImageContainer-main.detailImageContainer-backdrop):has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailImageContainer-main.detailImageContainer-backdrop .detailImage:is([style*="background-image"],:has(img[src]:not([src=""])))) .backdropContainer {visibility:hidden!important;}
-html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop {background:transparent;}
-html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop .detailImage:not([style*="background-image"]):not(:has(img[src]:not([src=""]))) {background-color:transparent;}
+
+/* Episode hero belongs to the scrolling item page; solid black underneath. */
+html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer > .detailImageContainer-main.detailImageContainer-backdrop) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .itemMainScrollSlider {padding-top:0!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) {padding-top:var(--ee-detail-title-offset)!important;background:#000!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop {inset:0 0 auto!important;z-index:0!important;mask-image:var(--ee-detail-backdrop-mask)!important;-webkit-mask-image:var(--ee-detail-backdrop-mask)!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailTextContainer {position:relative;z-index:1;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main .detailImage {background-color:transparent!important;}

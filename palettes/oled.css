@@ -1,0 +1,26 @@
+/* ElegantEmby 0.1.6 — experimental */
+:root {
+ --ee-bg: #000000; --ee-bg-raised: #151515; --ee-surface: #292929;
+ --ee-drawer: rgba(20,20,20,.9); --ee-header: rgba(20,20,20,.8);
+ --ee-text: #dedede; --ee-muted: #a0a0a0; --ee-contrast: #fff; --ee-inverse: #000000;
+ --ee-accent: #52b54b; --ee-accent-hover: #70cc68; --ee-submit: #32852e;
+ --ee-danger: #a91d1d; --ee-success: #299a5d; --ee-focus: #70cc68;
+ --ee-border: #414141; --ee-divider: rgba(255,255,255,.05);
+ --ee-selected: rgba(255,255,255,.125); --ee-hover: rgba(255,255,255,.9);
+ --ee-play: var(--ee-text); --ee-progress: var(--ee-text); --ee-card-outline: #fff;
+ --ee-buffer: rgba(128,128,128,.5); --ee-shadow: 0 1px 6px rgba(0,0,0,.3);
+ --ee-background: linear-gradient(0deg,var(--ee-bg) 35%,var(--ee-bg-raised));
+ --ee-card-bg: linear-gradient(0deg,var(--ee-bg),var(--ee-bg-raised));
+}
+
+:root {
+ --ee-shell-glow-tl: transparent;
+ --ee-shell-glow-tr: transparent;
+ --ee-shell-glow-bl: transparent;
+ --ee-shell-glow-br: transparent;
+ --ee-shell-background: #000;
+ --ee-docked-drawer: rgba(0,0,0,.28);
+ --ee-nav-selected-icon: var(--ee-accent-hover);
+}
+
+:root {--ee-background:#000;--ee-play:var(--ee-text);--ee-progress:var(--ee-accent);--ee-docked-drawer:rgba(0,0,0,.65);}

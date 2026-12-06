@@ -22,4 +22,4 @@ html:not(.layout-tv) .cardText-secondary {color:var(--ee-muted);}
 html:not(.layout-tv) .emby-scrollbuttons-scrollbutton {background:var(--ee-surface)!important;color:var(--ee-text)!important;border-radius:var(--ee-radius-lg)!important;box-shadow:var(--ee-shadow);}
 
 html:not(.layout-tv) .cardImageContainer.defaultCardBackground {background-color:var(--ee-bg-raised);}
-html:not(.layout-tv) .cardOverlayContainer {background-color:rgba(17,24,39,.35)!important;}
+html:not(.layout-tv) .cardOverlayContainer {background-color:rgba(0,0,0,.35)!important;}

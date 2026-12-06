@@ -2,14 +2,14 @@
 
 A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin](https://github.com/lscambo13/ElegantFin) and informed by the Emby-specific styling of [Embymalism](https://github.com/v1rusnl/Embymalism).
 
-ElegantEmby brings a muted slate palette, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
+ElegantEmby brings an OLED grayscale palette with green accents, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.5 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.6 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
-- Layered slate radial backgrounds, indigo accents and neutral playback controls.
+- True black backgrounds, grayscale surfaces, green accents and native homepage artwork.
 - Inter typography, rounded navigation and translucent surfaces.
 - Refined posters and hover controls, artwork-first movie and series detail pages, and optional cast portraits.
 - Consistent styling for libraries, search, dialogs, forms, playback and administration.
@@ -55,11 +55,11 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `--ee-bg` | `#111827` | Base background |
-| `--ee-bg-raised` | `#1d2635` | Raised background |
-| `--ee-surface` | `#384252` | Component surface |
-| `--ee-accent` | `#5d55e7` | Primary accent |
-| `--ee-text` | `#d1d5db` | Primary text |
+| `--ee-bg` | `#000000` | Base background |
+| `--ee-bg-raised` | `#151515` | Raised background |
+| `--ee-surface` | `#292929` | Component surface |
+| `--ee-accent` | `#52b54b` | Primary accent |
+| `--ee-text` | `#dedede` | Primary text |
 | `--ee-font` | Inter | Font family |
 | `--ee-card-radius` | `0.5em` | Card corner radius |
 | `--ee-card-scale` | `1.01` | Card hover scale |
@@ -74,7 +74,9 @@ Episode pages experimentally promote landscape detail artwork into a cinematic h
 
 Video details now use full-height cinematic artwork and a simplified primary layout. Restore pre-playback track selectors with `--ee-detail-track-display: flex;`, chapters with `--ee-detail-chapters-display: block;`, and technical information with `--ee-detail-technical-display: block;`. About sections containing links remain visible to preserve navigation. Metadata selectors and episode artwork fallback are experimental.
 
-See [core/tokens.css](core/tokens.css) and [palettes/elegant.css](palettes/elegant.css) for the complete definitions.
+Episode artwork scrolls with the page; native series art is disabled on landscape detail pages, with black as the missing-image fallback. Movie and series artwork uses CSS scroll-driven animation where supported, and solid secondary sections otherwise. Native homepage artwork is enabled.
+
+See [core/tokens.css](core/tokens.css) and [palettes/oled.css](palettes/oled.css) for the complete definitions.
 
 ## Project structure
 
@@ -87,7 +89,8 @@ ElegantEmby/
 │   ├── typography.css
 │   └── icons.css
 ├── palettes/
-│   └── elegant.css
+│   ├── elegant.css
+│   └── oled.css             # Default
 └── components/
     ├── header.css
     ├── navigation.css
