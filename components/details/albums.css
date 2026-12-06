@@ -1,0 +1,5 @@
+/* Square artwork pages retain a compact, left-aligned music header. */
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-square) > .detailTextContainer {align-items:flex-start!important;text-align:start!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-square) .mainDetailButtons {justify-content:flex-start!important;margin-inline:0!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-square) :is(.detail-mediaInfoPrimary,.mediaInfoPrimary) {justify-content:flex-start!important;text-align:start!important;margin-inline:0!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-square) .detailNameContainer {text-align:start!important;}

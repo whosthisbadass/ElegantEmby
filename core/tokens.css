@@ -22,11 +22,20 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.3"; }
+:root { --ee-version: "0.1.4"; }
 
 :root {
  --ee-detail-director-display: none;
  --ee-detail-tagline-display: block;
  --ee-detail-synopsis-width: 100ch;
  --ee-detail-play-min-width: 9em;
+}
+
+:root {
+ --ee-detail-episode-hero-height:45vh;
+ --ee-detail-episode-brightness:.85;
+ --ee-detail-episode-logo-height:5vh;
+ --ee-detail-resume-width:24rem;
+ --ee-detail-inline-edit-display:none;
+ --ee-detail-metadata-gap:.75em;
 }

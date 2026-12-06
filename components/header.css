@@ -7,3 +7,5 @@ html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton {backg
  html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton:hover {background:var(--ee-selected)!important;color:var(--ee-contrast)!important;}
 }
 html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton:focus-visible {background:var(--ee-selected)!important;}
+
+html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden])) .skinHeader:not(.videoOsdHeader):not(.headroom-scrolling) {background:linear-gradient(to bottom,rgba(17,24,39,.75),transparent)!important;}
