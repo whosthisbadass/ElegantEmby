@@ -18,3 +18,8 @@ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .itemName-primary-logo img {max-width:100%!important;max-height:100%!important;object-fit:contain;}
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer {justify-content:center!important;align-items:center!important;}
+
+/* Keep title controls together without removing editing functionality. */
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .detailNameContainer {width:100%!important;max-width:none!important;margin-inline:0!important;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer {position:relative;justify-content:center!important;gap:.5em;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer-logo .itemName-primary-logo {flex:0 1 auto!important;margin-inline:0!important;}

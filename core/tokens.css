@@ -11,15 +11,22 @@
 }
 
 :root {
- --ee-detail-hero-height: 59vh;
+ --ee-detail-hero-height: 55vh;
  --ee-detail-mobile-hero-height: 45vh;
  --ee-detail-secondary-hero-height: 25vh;
- --ee-detail-logo-width: 40%;
- --ee-detail-logo-height: 25vh;
+ --ee-detail-logo-width: 30%;
+ --ee-detail-logo-height: 18vh;
  --ee-detail-poster-display: none;
  --ee-detail-cast-display: none;
  --ee-detail-backdrop-mask: linear-gradient(to bottom,#000 15%,#000 40%,transparent 100%);
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.2"; }
+:root { --ee-version: "0.1.3"; }
+
+:root {
+ --ee-detail-director-display: none;
+ --ee-detail-tagline-display: block;
+ --ee-detail-synopsis-width: 100ch;
+ --ee-detail-play-min-width: 9em;
+}

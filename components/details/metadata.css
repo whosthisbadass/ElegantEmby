@@ -5,3 +5,25 @@ html:not(.layout-tv) .detailTextContainer .verticalFieldItem {margin-bottom:.65e
 html:not(.layout-tv) .detailMainContainer .detail-mediaInfoPrimary {justify-content:center;gap:.4em;}
 html:not(.layout-tv) .detailMainContainer .trackSelections {max-width:100%;margin-inline:auto;}
 html:not(.layout-tv) .mediaInfoItem-border {background:var(--ee-selected);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-xs);padding:.2em .45em;}
+
+/* Normalize native field widths left over from the split layout. */
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer {align-items:center!important;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.detail-mediaInfoPrimary,
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.mediaInfoPrimary {
+ width:100%!important;max-width:none!important;margin-inline:0!important;padding-inline:0!important;justify-content:center!important;text-align:center!important;
+}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem:is(.tagline,.overview-container) {
+ width:min(100%,var(--ee-detail-synopsis-width))!important;max-width:none!important;margin-inline:auto!important;padding-inline:0!important;box-sizing:border-box;text-align:start!important;align-self:center!important;
+}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.tagline:not(.hide):not([hidden]) {
+ display:var(--ee-detail-tagline-display)!important;font-style:italic;color:var(--ee-muted);
+}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.tagline > * {margin-inline:0!important;text-align:start!important;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.overview-container .overview-text {width:100%;text-align:start!important;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .verticalFieldItem.directors:not(.hide):not([hidden]) {display:var(--ee-detail-director-display)!important;}
+/* Match visible visual order; avoid changing the DOM or keyboard handlers. */
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer > .detailNameContainer {order:0;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer > :is(.detail-mediaInfoPrimary,.mediaInfoPrimary) {order:1;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer > .mainDetailButtons {order:2;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer > .trackSelections {order:3;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer > :not(.detailNameContainer,.detail-mediaInfoPrimary,.mediaInfoPrimary,.mainDetailButtons,.trackSelections) {order:4;}

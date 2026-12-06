@@ -2,3 +2,7 @@ html:not(.layout-tv) .detailMainContainer :is(.mainDetailButtons,.detailButtons)
 html:not(.layout-tv) .detailButtons button.detailButton {border-radius:var(--ee-radius-sm);background:var(--ee-surface);color:var(--ee-text);}
 html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume) {background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
 html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume) :is(.md-icon,.playButtonText) {color:inherit!important;}
+
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .mainDetailButtons {width:100%!important;max-width:none!important;margin-inline:0!important;justify-content:center!important;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .mainDetailButtons button.detailButton {min-height:2.75em;}
+html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .mainDetailButtons :is(.btnMainPlay,.btnResume) {min-width:var(--ee-detail-play-min-width);justify-content:center;}
