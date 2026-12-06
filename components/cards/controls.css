@@ -1,0 +1,6 @@
+@media(hover:hover) and (pointer:fine){
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary{position:absolute;inset:auto auto .65em .65em;transform:none;font-size:1.5em;background:var(--ee-play);color:var(--ee-inverse);border-radius:50%;}
+ html:not(.layout-tv) .cardOverlayContainer button[is="emby-ratingbutton"]{display:var(--ee-card-favorite-display);}
+ html:not(.layout-tv) .cardOverlayContainer button[is="emby-playstatebutton"]{display:var(--ee-card-watched-display);}
+}
+html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br {bottom:var(--ee-card-control-inset);right:var(--ee-card-control-inset);}

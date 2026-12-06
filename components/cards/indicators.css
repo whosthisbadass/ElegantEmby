@@ -1,0 +1,27 @@
+/* Corner treatment inspired by Ultrachromic (MIT); see licenses/Ultrachromic.txt.
+   Emby card indicator containers and individual badges may both carry offsets. */
+html:not(.layout-tv) .cardImageContainer .cardIndicators,
+html:not(.layout-tv) .cardImageContainer .cardIndicators-topright,
+html:not(.layout-tv) .cardImageContainer :is(.cardPlayedIndicator,.cardCountIndicator) {
+ top:0!important;right:0!important;margin:0!important;
+}
+html:not(.layout-tv) .cardImageContainer :is(.countIndicator,.playedIndicator) {
+ border-radius:0 var(--ee-card-radius) 0 var(--ee-card-radius)!important;
+ box-shadow:-1px 1px 4px rgba(0,0,0,.3);
+ min-width:1.8em;min-height:1.65em;
+ color:var(--ee-contrast)!important;
+}
+html:not(.layout-tv) .cardImageContainer .countIndicator {background:color-mix(in srgb,var(--ee-card-count-bg) var(--ee-card-indicator-strength),transparent)!important;}
+html:not(.layout-tv) .cardImageContainer .playedIndicator {background:rgba(0,0,0,var(--ee-card-indicator-opacity))!important;}
+html:not(.layout-tv) .cardImageContainer .mediaSourceIndicator {
+ top:0!important;left:0!important;margin:0!important;
+ border-radius:var(--ee-card-radius) 0 var(--ee-card-radius) 0!important;
+ background:rgba(0,0,0,var(--ee-card-indicator-opacity))!important;
+ color:var(--ee-contrast)!important;
+}
+html:not(.layout-tv) .cardImageContainer :is(.missingIndicator,.unairedIndicator) {
+ border-radius:0 var(--ee-card-radius) 0 var(--ee-card-radius)!important;
+ background:var(--ee-danger)!important;
+}
+html:not(.layout-tv) .countIndicator:not(.cardImageContainer *) {background:var(--ee-surface)!important;color:var(--ee-text)!important;}
+html:not(.layout-tv) .listItemPlayedIndicator.playedIndicator {background:var(--ee-play)!important;color:var(--ee-inverse)!important;}

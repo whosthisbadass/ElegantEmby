@@ -1,0 +1,11 @@
+/* Accent glow without changing card dimensions or scroller overflow. */
+html:not(.layout-tv) .card-hoverable {transition:transform var(--ee-motion);}
+@media(hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .card-hoverable:hover {transform:scale(var(--ee-card-scale));}
+ html:not(.layout-tv) .card-hoverable:hover .cardOverlayContainer {
+  outline:2px solid var(--ee-card-hover-outline,var(--ee-accent));outline-offset:-2px;
+  box-shadow:0 0 8px color-mix(in srgb,var(--ee-accent) var(--ee-card-glow-strength),transparent);
+ }
+}
+html:not(.layout-tv) .card-hoverable:focus-visible .cardOverlayContainer {outline:2px solid var(--ee-card-hover-outline,var(--ee-accent));outline-offset:-2px;}
+html:not(.layout-tv) .cardOverlayContainer {background-color:rgba(0,0,0,var(--ee-card-overlay-opacity))!important;}

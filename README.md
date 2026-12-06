@@ -5,13 +5,13 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings an OLED grayscale palette with green accents, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.10 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.11 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
 - True black backgrounds, grayscale surfaces, green accents and four-corner grayscale homepage gradients.
 - Inter typography, rounded navigation and translucent surfaces.
-- Refined posters and hover controls, artwork-first movie and series detail pages, and optional cast portraits.
+- Corner-attached card indicators, subtle accent hover glow, bottom-edge progress bars, artwork-first movie and series detail pages, and optional cast portraits.
 - Consistent styling for libraries, search, dialogs, forms, playback and administration.
 - Centralized CSS variables and independent component stylesheets.
 - No JavaScript, server plugin, build step or runtime dependency on another theme.
@@ -62,8 +62,10 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 | `--ee-text` | `#dedede` | Primary text |
 | `--ee-font` | Inter | Font family |
 | `--ee-card-radius` | `0.5em` | Card corner radius |
-| `--ee-card-scale` | `1.01` | Card hover scale |
-| `--ee-card-outline` | `#fff` | Card hover outline |
+| `--ee-card-scale` | `1.02` | Card hover scale |
+| `--ee-card-hover-outline` | `var(--ee-accent)` | Card hover outline |
+| `--ee-card-glow-strength` | `25%` | Hover glow intensity |
+| `--ee-card-progress-height` | `5px` | Artwork progress height |
 | `--ee-detail-gap` | `1.5rem` | Detail section spacing |
 | `--ee-person-radius` | `50%` | Cast portrait radius |
 | `--ee-progress-height` | `0.35em` | Progress indicator height |
@@ -75,6 +77,8 @@ Episode pages experimentally promote landscape detail artwork into a cinematic h
 Video details now use full-height cinematic artwork and a simplified primary layout. Restore pre-playback track selectors with `--ee-detail-track-display: flex;`, chapters with `--ee-detail-chapters-display: block;`, and technical information with `--ee-detail-technical-display: block;`. About sections containing links remain visible to preserve navigation. Metadata selectors and episode artwork fallback are experimental.
 
 Episode artwork scrolls with the page; native series art is disabled on landscape detail pages, with black as the missing-image fallback. Movie and series artwork uses CSS scroll-driven animation where supported, and solid secondary sections otherwise. The non-detail shell uses an Embymalism-inspired four-corner grayscale root gradient, a separate translucent black overlay and masked top-right native artwork. The zoom animation respects reduced-motion settings; artwork retains a configurable blur (`--ee-home-art-blur`, default 8px) even with reduced motion. Adjust `--ee-home-shade-top` and `--ee-home-shade-bottom` (defaults .45 and .50), `--ee-home-art-width` (50%), `--ee-home-art-height` (68%), and `--ee-home-art-duration` (8s).
+
+To use floating progress instead of the default bottom-edge style, import `variants/cards/progress-floating.css` after `theme.css` (use the same commit or tag for both imports).
 
 See [core/tokens.css](core/tokens.css) and [palettes/oled.css](palettes/oled.css) for the complete definitions.
 
@@ -98,6 +102,7 @@ ElegantEmby/
     ├── homepage.css
     ├── library.css
     ├── cards.css
+    ├── cards/                # Card modules
     ├── details.css
     ├── details/              # Detail-page modules
     ├── episodes.css
@@ -141,9 +146,10 @@ If you encounter a problem, remove the theme import and restore your previous Cu
 
 - [ElegantFin](https://github.com/lscambo13/ElegantFin) — visual design reference.
 - [ElegantFin JF12](https://github.com/mihaif7/elegantfin-jf12) — Modern layout and component design reference.
+- [Ultrachromic](https://github.com/CTalvio/Ultrachromic) — corner indicators and card styling inspiration (MIT; [notice](licenses/Ultrachromic.txt)).
 - [Embymalism](https://github.com/v1rusnl/Embymalism) — Emby selector and compatibility reference.
 
-ElegantEmby is an independent theme and is not affiliated with Emby or Jellyfin. Neither reference theme is imported at runtime.
+ElegantEmby is an independent theme and is not affiliated with Emby or Jellyfin. No reference theme is imported at runtime.
 
 ## License
 

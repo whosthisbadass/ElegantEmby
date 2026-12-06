@@ -4,7 +4,7 @@
  --ee-border-width: .06em; --ee-space: 1rem; --ee-page-padding: 3.3%;
  --ee-font: "Inter", system-ui, sans-serif; --ee-weight: 425;
  --ee-blur-sm: 5px; --ee-blur-md: 10px; --ee-blur-lg: 20px;
- --ee-motion: 250ms; --ee-card-scale: 1.01; --ee-card-radius: var(--ee-radius-sm);
+ --ee-motion: 250ms; --ee-card-scale: 1.02; --ee-card-radius: var(--ee-radius-sm);
  --ee-card-favorite-display: none; --ee-card-watched-display: none;
  --ee-detail-gap: 1.5rem; --ee-person-radius: 50%;
  --ee-header-radius: 1rem; --ee-progress-height: .35em;
@@ -22,7 +22,7 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.10"; }
+:root { --ee-version: "0.1.11"; }
 
 :root {
  --ee-detail-director-display: none;
@@ -56,4 +56,14 @@
  --ee-detail-album-hero-height: 55vh;
  --ee-detail-tagline-size: 1.15em;
  --ee-detail-synopsis-size: 1.12em;
+}
+
+:root {
+ --ee-card-hover-outline:var(--ee-accent);
+ --ee-card-glow-strength:25%;
+ --ee-card-count-bg:var(--ee-accent);
+ --ee-card-indicator-strength:80%;
+ --ee-card-indicator-opacity:.8;
+ --ee-card-progress-height:5px;
+ --ee-card-overlay-opacity:.25;
 }

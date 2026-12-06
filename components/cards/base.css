@@ -1,0 +1,6 @@
+html:not(.layout-tv) :is(.cardPadder-portrait,.cardPadder-backdrop,.cardPadder-square,.cardContent-background,.defaultCardBackground){border-radius:var(--ee-card-radius);box-shadow:var(--ee-shadow);overflow:hidden;}
+html:not(.layout-tv) .cardOverlayContainer{border-radius:var(--ee-card-radius);}
+html:not(.layout-tv) .cardText-first {padding-top:.4em;}
+html:not(.layout-tv) .cardText-secondary {color:var(--ee-muted);}
+html:not(.layout-tv) .emby-scrollbuttons-scrollbutton {background:var(--ee-surface)!important;color:var(--ee-text)!important;border-radius:var(--ee-radius-lg)!important;box-shadow:var(--ee-shadow);}
+html:not(.layout-tv) .cardImageContainer.defaultCardBackground {background-color:var(--ee-bg-raised);}

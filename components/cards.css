@@ -1,25 +1,5 @@
-/* ElegantEmby 0.1.1 — experimental */
-html:not(.layout-tv) :is(.cardPadder-portrait,.cardPadder-backdrop,.cardPadder-square,.cardContent-background,.defaultCardBackground){border-radius:var(--ee-card-radius);box-shadow:var(--ee-shadow);overflow:hidden;}
-html:not(.layout-tv) .cardOverlayContainer{border-radius:var(--ee-card-radius);}
-html:not(.layout-tv) .card-hoverable{transition:transform var(--ee-motion);}
-@media(hover:hover) and (pointer:fine){
- html:not(.layout-tv) .card-hoverable:hover{transform:scale(var(--ee-card-scale));}
- html:not(.layout-tv) .card-hoverable:hover .cardOverlayContainer{outline:2px solid var(--ee-card-outline);outline-offset:-2px;}
- html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary{position:absolute;inset:auto auto .65em .65em;transform:none;font-size:1.5em;background:var(--ee-play);color:var(--ee-inverse);border-radius:50%;}
- html:not(.layout-tv) .cardOverlayContainer button[is="emby-ratingbutton"]{display:var(--ee-card-favorite-display);}
- html:not(.layout-tv) .cardOverlayContainer button[is="emby-playstatebutton"]{display:var(--ee-card-watched-display);}
-}
-html:not(.layout-tv) .itemProgressBar{min-height:var(--ee-progress-height);border-radius:var(--ee-radius-lg);background:var(--ee-buffer)!important;overflow:hidden;}
-html:not(.layout-tv) .itemProgressBarForeground{background:var(--ee-progress)!important;border-radius:inherit;}
-html:not(.layout-tv) .countIndicator{background:var(--ee-surface)!important;color:var(--ee-text)!important;}
-
-/* Keep native virtual-scroller geometry and keyboard controls. */
-html:not(.layout-tv) .cardImageContainer .itemProgressBar {margin-inline:var(--ee-card-control-inset);margin-bottom:var(--ee-card-control-inset);width:auto;left:0;right:0;}
-html:not(.layout-tv) :is(.cardPlayedIndicator,.listItemPlayedIndicator).playedIndicator {background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
-html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br {bottom:var(--ee-card-control-inset);right:var(--ee-card-control-inset);}
-html:not(.layout-tv) .cardText-first {padding-top:.4em;}
-html:not(.layout-tv) .cardText-secondary {color:var(--ee-muted);}
-html:not(.layout-tv) .emby-scrollbuttons-scrollbutton {background:var(--ee-surface)!important;color:var(--ee-text)!important;border-radius:var(--ee-radius-lg)!important;box-shadow:var(--ee-shadow);}
-
-html:not(.layout-tv) .cardImageContainer.defaultCardBackground {background-color:var(--ee-bg-raised);}
-html:not(.layout-tv) .cardOverlayContainer {background-color:rgba(0,0,0,.35)!important;}
+@import url("./cards/base.css");
+@import url("./cards/indicators.css");
+@import url("./cards/hover.css");
+@import url("./cards/progress.css");
+@import url("./cards/controls.css");
