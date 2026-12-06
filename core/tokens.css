@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 :root {
  --ee-radius-xs: .375em; --ee-radius-sm: .5em; --ee-radius-lg: 1em; --ee-radius-xl: 1.25em;
  --ee-border-width: .06em; --ee-space: 1rem; --ee-page-padding: 3.3%;
@@ -8,4 +8,16 @@
  --ee-card-favorite-display: none; --ee-card-watched-display: none;
  --ee-detail-gap: 1.5rem; --ee-person-radius: 50%;
  --ee-header-radius: 1rem; --ee-progress-height: .35em;
+}
+
+:root {
+ --ee-detail-hero-height: 59vh;
+ --ee-detail-mobile-hero-height: 45vh;
+ --ee-detail-secondary-hero-height: 25vh;
+ --ee-detail-logo-width: 40%;
+ --ee-detail-logo-height: 25vh;
+ --ee-detail-poster-display: none;
+ --ee-detail-cast-display: none;
+ --ee-detail-backdrop-mask: linear-gradient(to bottom,#000 15%,#000 40%,transparent 100%);
+ --ee-card-control-inset: .65em;
 }

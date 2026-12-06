@@ -1,0 +1,4 @@
+html:not(.layout-tv) .topDetailsMain :is(.mainDetailButtons,.detailButtons) {justify-content:center;gap:.45em;flex-wrap:wrap;}
+html:not(.layout-tv) .detailButtons button.detailButton {border-radius:var(--ee-radius-sm);background:var(--ee-surface);color:var(--ee-text);}
+html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume) {background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
+html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume) :is(.md-icon,.playButtonText) {color:inherit!important;}

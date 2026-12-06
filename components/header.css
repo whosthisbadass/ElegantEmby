@@ -1,4 +1,9 @@
-/* ElegantEmby 0.1.0 — experimental */
-html:not(.layout-tv) .skinHeader:not(.videoOsdHeader){color:var(--ee-text);box-shadow:none;}
-html:not(.layout-tv) .skinHeader-withBackground:not(.videoOsdHeader){background:linear-gradient(180deg,var(--ee-header) 35%,transparent)!important;backdrop-filter:blur(var(--ee-blur-lg));border-bottom:0;}
-html:not(.layout-tv) .headerLeft .pageTitle{font-weight:600;}
+/* ElegantEmby — transparent application header with scroll glass */
+html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) {color:var(--ee-text);box-shadow:none!important;background:transparent!important;border-bottom:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;}
+html:not(.layout-tv) .skinHeader-withBackground.headroom-scrolling:not(.videoOsdHeader) {background:var(--ee-header)!important;backdrop-filter:saturate(1) blur(var(--ee-blur-lg))!important;-webkit-backdrop-filter:saturate(1) blur(var(--ee-blur-lg))!important;border-bottom:var(--ee-border-width) solid var(--ee-divider)!important;}
+html:not(.layout-tv) .headerLeft .pageTitle {font-weight:600;}
+html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton {background:transparent!important;color:var(--ee-text)!important;border-radius:var(--ee-radius-sm)!important;transition:background var(--ee-motion),color var(--ee-motion);}
+@media (hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton:hover {background:var(--ee-selected)!important;color:var(--ee-contrast)!important;}
+}
+html:not(.layout-tv) .skinHeader:not(.videoOsdHeader) button.headerButton:focus-visible {background:var(--ee-selected)!important;}

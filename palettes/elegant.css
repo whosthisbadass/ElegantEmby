@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 :root {
  --ee-bg: #111827; --ee-bg-raised: #1d2635; --ee-surface: #384252;
  --ee-drawer: rgba(30,40,54,.9); --ee-header: rgba(30,40,54,.8);
@@ -11,4 +11,17 @@
  --ee-buffer: rgba(128,128,128,.5); --ee-shadow: 0 1px 6px rgba(0,0,0,.3);
  --ee-background: linear-gradient(0deg,var(--ee-bg) 35%,var(--ee-bg-raised));
  --ee-card-bg: linear-gradient(0deg,var(--ee-bg),var(--ee-bg-raised));
+}
+
+:root {
+ --ee-shell-glow-tl: rgba(102,132,166,.42);
+ --ee-shell-glow-tr: rgba(54,66,84,.42);
+ --ee-shell-glow-bl: rgba(54,66,84,.38);
+ --ee-shell-glow-br: rgba(71,85,105,.32);
+ --ee-shell-background: radial-gradient(ellipse at top left,var(--ee-shell-glow-tl),transparent 75%),
+  radial-gradient(ellipse at top right,var(--ee-shell-glow-tr),transparent 75%),
+  radial-gradient(ellipse at bottom left,var(--ee-shell-glow-bl),transparent 75%),
+  radial-gradient(ellipse at bottom right,var(--ee-shell-glow-br),transparent 75%),var(--ee-bg);
+ --ee-docked-drawer: rgba(17,24,39,.28);
+ --ee-nav-selected-icon: var(--ee-accent-hover);
 }

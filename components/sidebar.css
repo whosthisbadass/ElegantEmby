@@ -1,5 +1,13 @@
-/* ElegantEmby 0.1.0 — experimental */
-html:not(.layout-tv) :is(.mainDrawer,.drawer-docked){background:var(--ee-drawer)!important;backdrop-filter:blur(var(--ee-blur-md));border-inline-end:var(--ee-border-width) solid var(--ee-border);color:var(--ee-text);}
-html:not(.layout-tv) .mainDrawer .navMenuOption{border-radius:var(--ee-radius-sm);margin-inline:.35em;}
-html:not(.layout-tv) .mainDrawer .navMenuOption-selected{background:var(--ee-selected)!important;color:var(--ee-contrast)!important;}
-html:not(.layout-tv) .mainDrawer .navDrawerListItemIcon{color:var(--ee-muted);}
+/* ElegantEmby — minimal docked drawer */
+html:not(.layout-tv) .mainDrawer {background:var(--ee-drawer)!important;color:var(--ee-text);backdrop-filter:blur(var(--ee-blur-md));border-inline-end:0!important;}
+html:not(.layout-tv) :is(.drawer-docked,.mainDrawer.drawer-docked) {background:var(--ee-docked-drawer)!important;border-inline-end:0!important;}
+html:not(.layout-tv) .mainDrawer .navMenuOption {border-radius:var(--ee-radius-sm);margin-inline:.35em;}
+html:not(.layout-tv) .mainDrawer :is(.navMenuOption-selected,.navMenuOption-selected .listItem-content,.navMenuOption-selected .listItem-content::before) {background:transparent!important;color:var(--ee-contrast)!important;}
+html:not(.layout-tv) .mainDrawer .navDrawerListItemIcon {font-size:150%;color:var(--ee-muted);}
+html:not(.layout-tv) .mainDrawer .navMenuOption-selected .navDrawerListItemIcon {color:var(--ee-nav-selected-icon)!important;}
+html:not(.layout-tv) .mainDrawer .navDrawerSearchFieldContainer .emby-input {background:transparent!important;border-color:transparent!important;border-radius:var(--ee-radius-lg);padding-block:.7em;}
+html:not(.layout-tv) .mainDrawer::-webkit-scrollbar-thumb {background:transparent;}
+html:not(.layout-tv) .mainDrawer:hover::-webkit-scrollbar-thumb {background:var(--ee-selected);}
+@media (hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .mainDrawer .navMenuOption:hover {background:var(--ee-selected)!important;}
+}

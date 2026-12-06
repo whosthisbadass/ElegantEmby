@@ -5,13 +5,13 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings a muted slate palette, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.0 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.1 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
-- Slate backgrounds, indigo accents and neutral playback controls.
+- Layered slate radial backgrounds, indigo accents and neutral playback controls.
 - Inter typography, rounded navigation and translucent surfaces.
-- Refined posters, hover controls, media details and cast portraits.
+- Refined posters and hover controls, artwork-first movie and series detail pages, and optional cast portraits.
 - Consistent styling for libraries, search, dialogs, forms, playback and administration.
 - Centralized CSS variables and independent component stylesheets.
 - No JavaScript, server plugin, build step or runtime dependency on another theme.
@@ -68,6 +68,8 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 | `--ee-person-radius` | `50%` | Cast portrait radius |
 | `--ee-progress-height` | `0.35em` | Progress indicator height |
 
+Cast & Crew is hidden by default on media details. Restore it with `--ee-detail-cast-display: block;` in your overrides. To restore portrait artwork, set `--ee-detail-poster-display: flex;`.
+
 See [core/tokens.css](core/tokens.css) and [palettes/elegant.css](palettes/elegant.css) for the complete definitions.
 
 ## Project structure
@@ -90,6 +92,7 @@ ElegantEmby/
     ├── library.css
     ├── cards.css
     ├── details.css
+    ├── details/              # Detail-page modules
     ├── episodes.css
     ├── people.css
     ├── dialogs.css

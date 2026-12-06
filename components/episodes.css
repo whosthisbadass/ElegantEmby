@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 html:not(.layout-tv) .detailsListItem{border-radius:var(--ee-radius-sm);border-bottom:var(--ee-border-width) solid var(--ee-divider);}
 html:not(.layout-tv) .listItemImage-backdrop{border-radius:var(--ee-radius-sm);}
-html:not(.layout-tv) .itemNextUpSection{background:var(--ee-selected);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-lg);padding:1em;}
+html:not(.layout-tv) .itemNextUpSection{background:transparent;border:0;border-radius:var(--ee-radius-lg);padding:0;}

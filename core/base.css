@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 :root:not(.layout-tv) {
  --theme-primary-color: var(--ee-accent) !important;
  --theme-primary-color-lightened: var(--ee-accent-hover) !important;
@@ -20,3 +20,9 @@ html:not(.layout-tv) .secondaryText {color:var(--ee-muted);}
 html:not(.layout-tv) :is(button,a,input,select,textarea,[tabindex]):focus-visible {outline:2px solid var(--ee-focus);outline-offset:2px;}
 html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-contrast);}
 @media(prefers-reduced-motion:reduce){:root:not(.layout-tv){--ee-motion:0ms;--ee-card-scale:1;}}
+
+/* Shell artwork is intentionally suppressed outside active item pages.
+   Use a visible item container rather than matching cached views indiscriminately. */
+html:not(.layout-tv) {background:var(--ee-shell-background) fixed!important;}
+html:not(.layout-tv) body:not(:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not([aria-hidden="true"]):not(.hide *):not(.hidden *):not([hidden] *):not([aria-hidden="true"] *))) .backgroundContainer:not(.backgroundContainer-transparent) {background:transparent!important;}
+html:not(.layout-tv) body:not(:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not([aria-hidden="true"]):not(.hide *):not(.hidden *):not([hidden] *):not([aria-hidden="true"] *))) .backdropImage {visibility:hidden!important;}

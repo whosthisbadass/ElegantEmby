@@ -1,0 +1,9 @@
+/* Use visible item details to scope shared artwork layers. */
+html:not(.layout-tv) body:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not(.hide *):not(.hidden *):not([hidden] *)) .backdropImage {
+ background-position:center top!important;object-position:center top!important;
+ height:var(--ee-detail-hero-height)!important;max-height:var(--ee-detail-hero-height);
+ -webkit-mask-image:var(--ee-detail-backdrop-mask);mask-image:var(--ee-detail-backdrop-mask);
+}
+html:not(.layout-tv) body:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not(.hide *):not(.hidden *):not([hidden] *)) .itemBackgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
+ background:linear-gradient(to bottom,transparent,var(--ee-bg) 95%)!important;
+}

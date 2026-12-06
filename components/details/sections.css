@@ -1,0 +1,2 @@
+html:not(.layout-tv) .details-additionalContent > .verticalSection {margin-block:var(--ee-detail-gap);}
+html:not(.layout-tv) .details-additionalContent .peopleSection {display:var(--ee-detail-cast-display)!important;}

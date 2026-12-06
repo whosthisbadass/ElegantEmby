@@ -1,4 +1,7 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 html:not(.layout-tv) .sectionTitleContainer{margin-block:.65em .35em;}
 html:not(.layout-tv) .verticalSection-extrabottompadding{margin-bottom:var(--ee-space);}
 html:not(.layout-tv) .sectionTitleMoreIcon{opacity:.75;}
+
+html:not(.layout-tv) .sectionTitle {font-weight:600;font-size:1.2em;}
+html:not(.layout-tv) .sectionTitleContainer {margin-block:.8em .5em;}

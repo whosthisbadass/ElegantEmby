@@ -1,6 +1,12 @@
-/* ElegantEmby 0.1.0 — experimental */
+/* ElegantEmby 0.1.1 — experimental */
 @media(max-width:48em){
  :root:not(.layout-tv){--ee-detail-gap:1rem;--ee-blur-lg:12px;--ee-header-radius:.75rem;}
  html:not(.layout-tv) :is(.headerMiddle,.tabs-viewmenubar) .emby-tab-button{padding-inline:.65em;}
  html:not(.layout-tv) .itemNextUpSection{padding:.65em;}
+}
+
+@media(max-width:48em){
+ :root:not(.layout-tv){--ee-detail-hero-height:var(--ee-detail-mobile-hero-height);--ee-detail-logo-width:85%;--ee-detail-logo-height:17vh;}
+ html:not(.layout-tv) .topDetailsMain:has(.detailImageContainer-main.detailImageContainer-portrait){padding-top:calc(var(--ee-detail-hero-height) * .5)!important;}
+ html:not(.layout-tv) .topDetailsMain .detailTextContainer{min-width:0;}
 }

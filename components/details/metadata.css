@@ -1,0 +1,7 @@
+html:not(.layout-tv) .topDetailsContainer .overview-text {line-height:1.6;max-width:none!important;text-align:start;}
+html:not(.layout-tv) .topDetailsContainer .overview-container {width:100%;max-width:none!important;text-align:start;}
+html:not(.layout-tv) .topDetailsContainer .btnOverviewText {text-align:start;max-width:none!important;}
+html:not(.layout-tv) .detailTextContainer .verticalFieldItem {margin-bottom:.65em;}
+html:not(.layout-tv) .topDetailsMain .detail-mediaInfoPrimary {justify-content:center;gap:.4em;}
+html:not(.layout-tv) .topDetailsMain .trackSelections {max-width:100%;margin-inline:auto;}
+html:not(.layout-tv) .mediaInfoItem-border {background:var(--ee-selected);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-xs);padding:.2em .45em;}
