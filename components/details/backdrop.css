@@ -1,9 +1,10 @@
-/* Use visible item details to scope shared artwork layers. */
-html:not(.layout-tv) body:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not(.hide *):not(.hidden *):not([hidden] *)) .backdropImage {
+/* Shared backdrop is a sibling of item views. Scope through the active view. */
+html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden])) .backdropContainer .backdropImage {
  background-position:center top!important;object-position:center top!important;
  height:var(--ee-detail-hero-height)!important;max-height:var(--ee-detail-hero-height);
  -webkit-mask-image:var(--ee-detail-backdrop-mask);mask-image:var(--ee-detail-backdrop-mask);
 }
-html:not(.layout-tv) body:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not(.hide *):not(.hidden *):not([hidden] *)) .itemBackgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
- background:linear-gradient(to bottom,transparent,var(--ee-bg) 95%)!important;
+html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden])) .itemBackgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
+ background:linear-gradient(to bottom,rgba(17,24,39,.12),var(--ee-bg) var(--ee-detail-hero-height))!important;
 }
+html:not(.layout-tv) .backdropImage:not(.displayingBackdropImage) {visibility:hidden!important;}

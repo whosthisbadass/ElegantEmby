@@ -1,2 +1,2 @@
-html:not(.layout-tv) .details-additionalContent > .verticalSection {margin-block:var(--ee-detail-gap);}
-html:not(.layout-tv) .details-additionalContent .peopleSection {display:var(--ee-detail-cast-display)!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .details-additionalContent > .verticalSection {margin-block:var(--ee-detail-gap);}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .details-additionalContent > .verticalSection.peopleSection:not(.hide):not([hidden]) {display:var(--ee-detail-cast-display)!important;}

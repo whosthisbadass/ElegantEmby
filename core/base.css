@@ -21,8 +21,8 @@ html:not(.layout-tv) :is(button,a,input,select,textarea,[tabindex]):focus-visibl
 html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-contrast);}
 @media(prefers-reduced-motion:reduce){:root:not(.layout-tv){--ee-motion:0ms;--ee-card-scale:1;}}
 
-/* Shell artwork is intentionally suppressed outside active item pages.
-   Use a visible item container rather than matching cached views indiscriminately. */
+
+/* Emby keeps inactive item views in the DOM with .page-hidden. */
 html:not(.layout-tv) {background:var(--ee-shell-background) fixed!important;}
-html:not(.layout-tv) body:not(:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not([aria-hidden="true"]):not(.hide *):not(.hidden *):not([hidden] *):not([aria-hidden="true"] *))) .backgroundContainer:not(.backgroundContainer-transparent) {background:transparent!important;}
-html:not(.layout-tv) body:not(:has(.topDetailsContainer:not(.hide):not(.hidden):not([hidden]):not([aria-hidden="true"]):not(.hide *):not(.hidden *):not([hidden] *):not([aria-hidden="true"] *))) .backdropImage {visibility:hidden!important;}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer:not(.backgroundContainer-transparent) {background:transparent!important;}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer {visibility:hidden!important;}

@@ -1,20 +1,20 @@
-/* Stack only known portrait and landscape media containers. */
-html:not(.layout-tv) .topDetailsMain:has(.detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) {
+/* Verified Emby detail artwork and text are siblings in detailMainContainer. */
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) {
  display:flex!important;flex-direction:column!important;align-items:center!important;
 }
-html:not(.layout-tv) .topDetailsMain:has(.detailImageContainer-main.detailImageContainer-portrait) {
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer-withitembackdrop:has(> .detailImageContainer-main.detailImageContainer-portrait) {
  padding-top:calc(var(--ee-detail-hero-height) * .57)!important;
 }
-html:not(.layout-tv) .topDetailsMain .detailImageContainer-main.detailImageContainer-portrait {display:var(--ee-detail-poster-display)!important;}
-html:not(.layout-tv) .topDetailsMain:has(.detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .detailTextContainer {
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer-withitembackdrop > .detailImageContainer-main.detailImageContainer-portrait {display:var(--ee-detail-poster-display)!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer {
  width:100%!important;max-width:none!important;min-width:0!important;margin-inline:0!important;text-align:center;
 }
-html:not(.layout-tv) .topDetailsMain .detailImageContainer-main:is(.detailImageContainer-backdrop,.detailImageContainer-fourThree) {
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer > .detailImageContainer-main:is(.detailImageContainer-backdrop,.detailImageContainer-fourThree) {
  width:min(40vh,90%)!important;max-width:90%!important;margin:1em auto!important;align-self:center!important;
 }
-html:not(.layout-tv) .topDetailsMain .detailImageContainerCard-cardBox {border-radius:var(--ee-radius-lg);box-shadow:var(--ee-shadow);}
-html:not(.layout-tv) .topDetailsMain .itemName-primary-logo {
- width:var(--ee-detail-logo-width)!important;max-width:90%;height:var(--ee-detail-logo-height)!important;
- max-height:25vh;min-width:min(12em,90%);background-size:contain!important;background-position:center!important;margin-inline:auto!important;
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailImageContainerCard-cardBox {border-radius:var(--ee-radius-lg);box-shadow:var(--ee-shadow);}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-portrait) .itemName-primary-logo {
+ width:var(--ee-detail-logo-width)!important;max-width:90%;height:var(--ee-detail-logo-height)!important;min-width:min(12em,90%);margin-inline:auto!important;justify-content:center!important;
 }
-html:not(.layout-tv) .topDetailsMain .itemPrimaryNameContainer-logo {justify-content:center!important;align-items:center!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .itemName-primary-logo img {max-width:100%!important;max-height:100%!important;object-fit:contain;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer {justify-content:center!important;align-items:center!important;}

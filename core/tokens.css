@@ -21,3 +21,5 @@
  --ee-detail-backdrop-mask: linear-gradient(to bottom,#000 15%,#000 40%,transparent 100%);
  --ee-card-control-inset: .65em;
 }
+
+:root { --ee-version: "0.1.2"; }

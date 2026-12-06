@@ -7,6 +7,6 @@
 
 @media(max-width:48em){
  :root:not(.layout-tv){--ee-detail-hero-height:var(--ee-detail-mobile-hero-height);--ee-detail-logo-width:85%;--ee-detail-logo-height:17vh;}
- html:not(.layout-tv) .topDetailsMain:has(.detailImageContainer-main.detailImageContainer-portrait){padding-top:calc(var(--ee-detail-hero-height) * .5)!important;}
- html:not(.layout-tv) .topDetailsMain .detailTextContainer{min-width:0;}
+ html:not(.layout-tv) .detailMainContainer-withitembackdrop:has(> .detailImageContainer-main.detailImageContainer-portrait){padding-top:calc(var(--ee-detail-hero-height) * .5)!important;}
+ html:not(.layout-tv) .detailMainContainer .detailTextContainer{min-width:0;}
 }
