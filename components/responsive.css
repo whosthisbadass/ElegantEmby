@@ -1,0 +1,6 @@
+/* ElegantEmby 0.1.0 — experimental */
+@media(max-width:48em){
+ :root:not(.layout-tv){--ee-detail-gap:1rem;--ee-blur-lg:12px;--ee-header-radius:.75rem;}
+ html:not(.layout-tv) :is(.headerMiddle,.tabs-viewmenubar) .emby-tab-button{padding-inline:.65em;}
+ html:not(.layout-tv) .itemNextUpSection{padding:.65em;}
+}

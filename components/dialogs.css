@@ -1,0 +1,3 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) .dialog:not(.sliderBubble):not(.chapterThumbImageContainer){background:var(--ee-drawer)!important;color:var(--ee-text);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-lg);box-shadow:var(--ee-shadow);backdrop-filter:blur(var(--ee-blur-sm));}
+html:not(.layout-tv) :is(.formDialogHeader,.formDialogFooter):not(.formDialogHeader-clear):not(.formDialogFooter-clear){background:var(--ee-bg-raised);}

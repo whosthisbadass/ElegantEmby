@@ -1,0 +1,13 @@
+/* ElegantEmby 0.1.0 — experimental */
+/* Scope artwork changes to item views; keep native document flow. */
+html:not(.layout-tv) .itemBackgroundContainer.withBackdrop:not(.backgroundContainer-transparent){background:linear-gradient(0deg,var(--ee-bg) 12%,transparent 85%)!important;}
+html:not(.layout-tv) body:has(.topDetailsContainer) .backdropImage{background-position:center top;object-position:center top;mask-image:linear-gradient(to bottom,#000 15%,transparent 100%);}
+html:not(.layout-tv) .detailImageContainerCard-cardBox{border-radius:var(--ee-radius-lg);box-shadow:var(--ee-shadow);}
+html:not(.layout-tv) .topDetailsContainer .overview-text{line-height:1.55;}
+html:not(.layout-tv) .detailTextContainer .verticalFieldItem{margin-bottom:.65em;}
+html:not(.layout-tv) .mediaInfoItem-border{background:var(--ee-selected);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-xs);padding:.2em .45em;}
+html:not(.layout-tv) .mainDetailButtons{gap:.45em;}
+html:not(.layout-tv) .detailButtons button.detailButton{border-radius:var(--ee-radius-sm);background:var(--ee-surface);color:var(--ee-text);}
+html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume){background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
+html:not(.layout-tv) .detailButtons :is(.btnMainPlay,.btnResume) :is(.md-icon,.playButtonText){color:inherit!important;}
+html:not(.layout-tv) .details-additionalContent > .verticalSection{margin-block:var(--ee-detail-gap);}

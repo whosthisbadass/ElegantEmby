@@ -1,0 +1,5 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) :is(.headerMiddle,.tabs-viewmenubar) .emby-tab-button{border-radius:var(--ee-header-radius);margin-inline:.15em;padding-inline:1em;color:var(--ee-text);}
+html:not(.layout-tv) :is(.headerMiddle,.tabs-viewmenubar) .emby-tab-button-active{background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
+@media(hover:hover){html:not(.layout-tv) :is(.headerMiddle,.tabs-viewmenubar) .emby-tab-button:not(.emby-tab-button-active):hover{background:var(--ee-selected);}}
+html:not(.layout-tv) .tabs-viewmenubar-slider{background:transparent!important;}

@@ -1,0 +1,6 @@
+/* ElegantEmby 0.1.0 — experimental */
+/* Retain native virtual scrolling and card dimensions. */
+html:not(.layout-tv) .filter-active{background:var(--ee-selected)!important;color:var(--ee-contrast)!important;}
+html:not(.layout-tv) .paperList{background:var(--ee-bg-raised);border-radius:var(--ee-radius-lg);}
+html:not(.layout-tv) .listItem-hoverable{border-radius:var(--ee-radius-sm);}
+@media(hover:hover){html:not(.layout-tv) .listItem-hoverable:hover{background:var(--ee-selected);}}

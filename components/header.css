@@ -1,0 +1,4 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) .skinHeader:not(.videoOsdHeader){color:var(--ee-text);box-shadow:none;}
+html:not(.layout-tv) .skinHeader-withBackground:not(.videoOsdHeader){background:linear-gradient(180deg,var(--ee-header) 35%,transparent)!important;backdrop-filter:blur(var(--ee-blur-lg));border-bottom:0;}
+html:not(.layout-tv) .headerLeft .pageTitle{font-weight:600;}

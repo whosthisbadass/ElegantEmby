@@ -1,0 +1,5 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) :is(.mainDrawer,.drawer-docked){background:var(--ee-drawer)!important;backdrop-filter:blur(var(--ee-blur-md));border-inline-end:var(--ee-border-width) solid var(--ee-border);color:var(--ee-text);}
+html:not(.layout-tv) .mainDrawer .navMenuOption{border-radius:var(--ee-radius-sm);margin-inline:.35em;}
+html:not(.layout-tv) .mainDrawer .navMenuOption-selected{background:var(--ee-selected)!important;color:var(--ee-contrast)!important;}
+html:not(.layout-tv) .mainDrawer .navDrawerListItemIcon{color:var(--ee-muted);}

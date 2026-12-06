@@ -1,0 +1,3 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) .nowPlayingBarTop{background:var(--ee-header);backdrop-filter:blur(var(--ee-blur-lg));border-top:var(--ee-border-width) solid var(--ee-border);}
+html:not(.layout-tv) .trackList .detailsListItem{border-radius:var(--ee-radius-xs);}

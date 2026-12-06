@@ -1,0 +1,3 @@
+/* ElegantEmby 0.1.0 — experimental */
+/* No external background image or hidden server/account controls. */
+html:not(.layout-tv) :is(.view-startup-manuallogin,.view-startup-login){background:var(--ee-background);}

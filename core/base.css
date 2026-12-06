@@ -1,0 +1,22 @@
+/* ElegantEmby 0.1.0 — experimental */
+:root:not(.layout-tv) {
+ --theme-primary-color: var(--ee-accent) !important;
+ --theme-primary-color-lightened: var(--ee-accent-hover) !important;
+ --theme-accent-text-color: var(--ee-accent-hover) !important;
+ --theme-accent-text-color-darkbg: var(--ee-accent-hover) !important;
+ --theme-icon-focus-background: var(--ee-selected) !important;
+ --theme-background: var(--ee-bg) !important;
+ --drawer-background: var(--ee-drawer) !important;
+ --docked-drawer-background: var(--ee-drawer) !important;
+ --header-blur-background: var(--ee-header) !important;
+ --footer-blur-background: var(--ee-header) !important;
+ --dialog-header-background: var(--ee-bg-raised) !important;
+ --button-background: var(--ee-surface) !important;
+ --card-background: var(--ee-bg-raised) !important;
+}
+html:not(.layout-tv) .backgroundContainer:not(.backgroundContainer-transparent):not(.withBackdrop) {background:var(--ee-background)!important;}
+html:not(.layout-tv) body {color:var(--ee-text);}
+html:not(.layout-tv) .secondaryText {color:var(--ee-muted);}
+html:not(.layout-tv) :is(button,a,input,select,textarea,[tabindex]):focus-visible {outline:2px solid var(--ee-focus);outline-offset:2px;}
+html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-contrast);}
+@media(prefers-reduced-motion:reduce){:root:not(.layout-tv){--ee-motion:0ms;--ee-card-scale:1;}}

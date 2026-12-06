@@ -1,0 +1,14 @@
+/* ElegantEmby 0.1.0 — experimental */
+:root {
+ --ee-bg: #111827; --ee-bg-raised: #1d2635; --ee-surface: #384252;
+ --ee-drawer: rgba(30,40,54,.9); --ee-header: rgba(30,40,54,.8);
+ --ee-text: #d1d5db; --ee-muted: #9ca3af; --ee-contrast: #fff; --ee-inverse: #111827;
+ --ee-accent: #5d55e7; --ee-accent-hover: #756fe2; --ee-submit: #3d36b2;
+ --ee-danger: #a91d1d; --ee-success: #299a5d; --ee-focus: #6095ff;
+ --ee-border: #47505c; --ee-divider: rgba(255,255,255,.05);
+ --ee-selected: rgba(255,255,255,.125); --ee-hover: rgba(255,255,255,.9);
+ --ee-play: var(--ee-text); --ee-progress: var(--ee-text); --ee-card-outline: #fff;
+ --ee-buffer: rgba(128,128,128,.5); --ee-shadow: 0 1px 6px rgba(0,0,0,.3);
+ --ee-background: linear-gradient(0deg,var(--ee-bg) 35%,var(--ee-bg-raised));
+ --ee-card-bg: linear-gradient(0deg,var(--ee-bg),var(--ee-bg-raised));
+}

@@ -1,0 +1,6 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) .videoOsdBottom .emby-slider-background{height:var(--ee-progress-height);border-radius:var(--ee-radius-lg);}
+html:not(.layout-tv) .videoOsdBottom .emby-slider-background-lower{background:var(--ee-progress)!important;}
+html:not(.layout-tv) .videoOsdBottom .emby-slider::-webkit-slider-thumb{background:var(--ee-contrast)!important;}
+html:not(.layout-tv) .videoOsdBottom .emby-slider::-moz-range-thumb{background:var(--ee-contrast)!important;}
+html:not(.layout-tv) .videoOsdBottom{color:var(--ee-text);}

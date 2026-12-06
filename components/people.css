@@ -1,0 +1,6 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) .peopleItemsContainer :is(.cardPadder-portrait,.cardOverlayContainer){border-radius:var(--ee-person-radius);}
+/* Square crop is intentional; no hardcoded row height. */
+html:not(.layout-tv) .peopleItemsContainer .cardPadder-portrait{aspect-ratio:1;padding-bottom:0!important;}
+html:not(.layout-tv) .peopleItemsContainer .coveredImage{object-fit:cover;background-size:cover;background-position:center 20%;}
+html:not(.layout-tv) .peopleItemsContainer .cardText{text-align:center;}

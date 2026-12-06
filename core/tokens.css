@@ -1,0 +1,11 @@
+/* ElegantEmby 0.1.0 — experimental */
+:root {
+ --ee-radius-xs: .375em; --ee-radius-sm: .5em; --ee-radius-lg: 1em; --ee-radius-xl: 1.25em;
+ --ee-border-width: .06em; --ee-space: 1rem; --ee-page-padding: 3.3%;
+ --ee-font: "Inter", system-ui, sans-serif; --ee-weight: 425;
+ --ee-blur-sm: 5px; --ee-blur-md: 10px; --ee-blur-lg: 20px;
+ --ee-motion: 250ms; --ee-card-scale: 1.01; --ee-card-radius: var(--ee-radius-sm);
+ --ee-card-favorite-display: none; --ee-card-watched-display: none;
+ --ee-detail-gap: 1.5rem; --ee-person-radius: 50%;
+ --ee-header-radius: 1rem; --ee-progress-height: .35em;
+}

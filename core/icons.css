@@ -1,0 +1,5 @@
+/* ElegantEmby 0.1.0 — experimental */
+/* Keep Emby's native glyph mappings. */
+html:not(.layout-tv) .md-icon {font-variation-settings:"FILL" 1,"wght" 400,"GRAD" 0,"opsz" 24;}
+html:not(.layout-tv) .paper-icon-button-light {border-radius:var(--ee-radius-sm);transition:background var(--ee-motion),color var(--ee-motion);}
+@media(hover:hover){html:not(.layout-tv) .paper-icon-button-light:hover{background:var(--ee-selected);}}

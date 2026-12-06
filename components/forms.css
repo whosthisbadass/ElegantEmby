@@ -1,0 +1,5 @@
+/* ElegantEmby 0.1.0 — experimental */
+html:not(.layout-tv) :is(.emby-input,.emby-textarea,.emby-select){background:var(--ee-surface)!important;color:var(--ee-text);border:var(--ee-border-width) solid var(--ee-border);border-radius:var(--ee-radius-sm);}
+html:not(.layout-tv) :is(.emby-input,.emby-textarea,.emby-select):focus{border-color:var(--ee-focus);}
+html:not(.layout-tv) .emby-checkbox:checked + .checkboxLabel:before{background:var(--ee-accent);border-color:var(--ee-accent);}
+html:not(.layout-tv) .emby-toggle:checked~.toggleSwitch{background:var(--ee-accent);}

@@ -1,0 +1,5 @@
+/* ElegantEmby 0.1.0 — experimental */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+html:not(.layout-tv) body {font-family:var(--ee-font);font-weight:var(--ee-weight);font-optical-sizing:auto;}
+html:not(.layout-tv) :is(button,input,select,textarea):not(.md-icon){font-family:inherit;}
+html:not(.layout-tv) :is(.sectionTitle,.pageTitle){font-weight:600;letter-spacing:-.02em;}
