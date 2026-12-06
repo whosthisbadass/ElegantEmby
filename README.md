@@ -5,7 +5,7 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings a muted slate palette, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.4 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.5 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
@@ -71,6 +71,8 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 Cast & Crew and standalone director metadata are hidden by default on media details. Restore the director field with `--ee-detail-director-display: block;`. Hide the tagline with `--ee-detail-tagline-display: none;`. Restore it with `--ee-detail-cast-display: block;` in your overrides. To restore portrait artwork, set `--ee-detail-poster-display: flex;`.
 
 Episode pages experimentally promote landscape detail artwork into a cinematic hero. Square-artwork pages retain left-aligned controls. Inline detail editing shortcuts can be restored with `--ee-detail-inline-edit-display: inline-flex;` (native More-menu availability varies).
+
+Video details now use full-height cinematic artwork and a simplified primary layout. Restore pre-playback track selectors with `--ee-detail-track-display: flex;`, chapters with `--ee-detail-chapters-display: block;`, and technical information with `--ee-detail-technical-display: block;`. About sections containing links remain visible to preserve navigation. Metadata selectors and episode artwork fallback are experimental.
 
 See [core/tokens.css](core/tokens.css) and [palettes/elegant.css](palettes/elegant.css) for the complete definitions.
 

@@ -2,14 +2,14 @@
    Keep the native series backdrop underneath as a fallback. No URL extraction. */
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) {
  position:relative;isolation:isolate;
- padding-top:calc(var(--ee-detail-episode-hero-height) * .68)!important;
+ padding-top:max(0px,calc(var(--ee-detail-title-offset) - var(--ee-detail-episode-header-offset)))!important;
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop {
- position:absolute!important;inset:0 0 auto!important;width:100%!important;max-width:none!important;
+ position:absolute!important;inset:calc(-1 * var(--ee-detail-episode-header-offset)) 0 auto!important;width:100%!important;max-width:none!important;
  height:var(--ee-detail-episode-hero-height)!important;margin:0!important;
  z-index:-1;pointer-events:none;
- mask-image:linear-gradient(to bottom,#000 10%,#000 35%,transparent 100%);
- -webkit-mask-image:linear-gradient(to bottom,#000 10%,#000 35%,transparent 100%);
+ mask-image:var(--ee-detail-backdrop-mask);
+ -webkit-mask-image:var(--ee-detail-backdrop-mask);
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop :is(.detailImageContainerCard,.detailImageContainerCard-cardBox,.detailImage) {
  width:100%!important;max-width:none!important;height:100%!important;max-height:none!important;
@@ -17,11 +17,11 @@ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([
  transform:none!important;
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop .detailImage {
- background-size:cover!important;background-position:center!important;
+ background-size:cover!important;background-position:center top!important;
  filter:brightness(var(--ee-detail-episode-brightness));
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop .detailImage img {
- width:100%!important;height:100%!important;object-fit:cover!important;object-position:center;
+ width:100%!important;height:100%!important;object-fit:cover!important;object-position:center top;
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop .cardOverlayContainer {display:none!important;}
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) .detailNameContainer {text-align:center!important;}
@@ -30,6 +30,12 @@ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) .detailNameContainer .itemName-secondary {text-align:center!important;font-size:1.5em!important;}
 /* Landscape artwork is a proxy for episode pages, not a verified media-type flag. */
 @media(max-width:48em) {
- html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) {padding-top:calc(var(--ee-detail-episode-hero-height) * .65)!important;}
+ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) {padding-top:max(0px,calc(var(--ee-detail-title-offset) - var(--ee-detail-episode-header-offset)))!important;}
  html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop:not(.hide) {display:flex!important;}
 }
+
+/* Suppress underlying series art only if the episode has a detectable image.
+   Keep the native backdrop as fallback for missing or unrecognized artwork. */
+html:not(.layout-tv) body:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer > .detailImageContainer-main.detailImageContainer-backdrop):has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailImageContainer-main.detailImageContainer-backdrop .detailImage:is([style*="background-image"],:has(img[src]:not([src=""])))) .backdropContainer {visibility:hidden!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop {background:transparent;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main.detailImageContainer-backdrop) > .detailImageContainer-main.detailImageContainer-backdrop .detailImage:not([style*="background-image"]):not(:has(img[src]:not([src=""]))) {background-color:transparent;}

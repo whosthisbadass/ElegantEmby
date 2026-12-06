@@ -1,5 +1,5 @@
 /* ElegantEmby — artwork-first media details.
-   Portrait media get the cinematic hero; landscape and square media retain artwork. */
+   Video pages get a full-height cinematic hero; square artwork retains its compact layout. */
 @import url("./details/backdrop.css");
 @import url("./details/layout.css");
 @import url("./details/actions.css");
@@ -7,3 +7,4 @@
 @import url("./details/sections.css");
 @import url("./details/episodes.css");
 @import url("./details/albums.css");
+@import url("./details/visibility.css");

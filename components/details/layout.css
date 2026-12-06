@@ -3,7 +3,7 @@ html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([
  display:flex!important;flex-direction:column!important;align-items:center!important;
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer-withitembackdrop:has(> .detailImageContainer-main.detailImageContainer-portrait) {
- padding-top:calc(var(--ee-detail-hero-height) * .57)!important;
+ padding-top:var(--ee-detail-title-offset)!important;
 }
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer-withitembackdrop > .detailImageContainer-main.detailImageContainer-portrait {display:var(--ee-detail-poster-display)!important;}
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) > .detailTextContainer {
@@ -25,4 +25,6 @@ html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detail
 html:not(.layout-tv) .itemView.view-item-item .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer-logo .itemName-primary-logo {flex:0 1 auto!important;margin-inline:0!important;}
 
 html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .itemPrimaryNameContainer-logo {display:flex!important;justify-content:center!important;width:100%!important;}
-html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailNameContainer button.btnDetailEdit:is(.btnEditMetadata,.btnEditImages) {display:var(--ee-detail-inline-edit-display)!important;}
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer:has(> .detailImageContainer-main:is(.detailImageContainer-portrait,.detailImageContainer-backdrop,.detailImageContainer-fourThree)) .detailNameContainer button.btnDetailEdit:is(.btnEditMetadata,.btnEditImages) {display:var(--ee-detail-inline-edit-display)!important;}
+
+html:not(.layout-tv) .itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]) .detailMainContainer-withitembackdrop:has(> .detailImageContainer-main.detailImageContainer-portrait) .itemName-primary-logo {min-width:0!important;}
