@@ -1,4 +1,4 @@
-/* ElegantEmby 0.1.9 — experimental */
+/* ElegantEmby 0.1.10 — experimental */
 :root {
  --ee-bg: #000000; --ee-bg-raised: #151515; --ee-surface: #292929;
  --ee-drawer: rgba(20,20,20,.9); --ee-header: rgba(20,20,20,.8);
@@ -30,4 +30,4 @@
 
 :root {--ee-background:#000;--ee-play:var(--ee-text);--ee-progress:var(--ee-accent);--ee-docked-drawer:rgba(0,0,0,.65);}
 
-:root { --ee-home-shade-top:.45; --ee-home-shade-bottom:.50; --ee-home-art-width:50%; --ee-home-art-height:68%; --ee-home-art-saturation:1.5; --ee-home-art-zoom:1.2; --ee-home-art-duration:8s; }
+:root { --ee-home-shade-top:.45; --ee-home-shade-bottom:.50; --ee-home-art-width:50%; --ee-home-art-height:68%; --ee-home-art-saturation:1.5; --ee-home-art-zoom:1.2; --ee-home-art-duration:8s; --ee-home-art-blur:8px; }

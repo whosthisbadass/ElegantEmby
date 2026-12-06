@@ -16,7 +16,7 @@ html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):no
  mask-composite:intersect;
  -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 40%),linear-gradient(to top,transparent 0%,#000 40%);
  -webkit-mask-composite:source-in;
- pointer-events:none;transform-origin:60% 25%;
+ pointer-events:none;transform-origin:60% 25%;filter:blur(var(--ee-home-art-blur,8px));
 }
 html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage.displayingBackdropImage {
  animation:ee-home-art-reveal var(--ee-home-art-duration,8s) ease-in-out forwards;
@@ -25,9 +25,9 @@ html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):no
  opacity:0!important;visibility:hidden!important;animation:none!important;
 }
 @keyframes ee-home-art-reveal {
- from {transform:scale(1);filter:blur(8px);}
- to {transform:scale(var(--ee-home-art-zoom,1.2));filter:blur(0);}
+ from {transform:scale(1);filter:blur(var(--ee-home-art-blur,8px));}
+ to {transform:scale(var(--ee-home-art-zoom,1.2));filter:blur(var(--ee-home-art-blur,8px));}
 }
 @media(prefers-reduced-motion:reduce) {
- html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage.displayingBackdropImage {animation:none!important;transform:none!important;filter:none!important;}
+ html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage.displayingBackdropImage {animation:none!important;transform:none!important;filter:blur(var(--ee-home-art-blur,8px))!important;}
 }

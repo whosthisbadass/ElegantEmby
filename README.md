@@ -5,7 +5,7 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings an OLED grayscale palette with green accents, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.9 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.10 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
@@ -74,7 +74,7 @@ Episode pages experimentally promote landscape detail artwork into a cinematic h
 
 Video details now use full-height cinematic artwork and a simplified primary layout. Restore pre-playback track selectors with `--ee-detail-track-display: flex;`, chapters with `--ee-detail-chapters-display: block;`, and technical information with `--ee-detail-technical-display: block;`. About sections containing links remain visible to preserve navigation. Metadata selectors and episode artwork fallback are experimental.
 
-Episode artwork scrolls with the page; native series art is disabled on landscape detail pages, with black as the missing-image fallback. Movie and series artwork uses CSS scroll-driven animation where supported, and solid secondary sections otherwise. The non-detail shell uses an Embymalism-inspired four-corner grayscale root gradient, a separate translucent black overlay and masked top-right native artwork. The reveal animation respects reduced-motion settings. Adjust `--ee-home-shade-top` and `--ee-home-shade-bottom` (defaults .45 and .50), `--ee-home-art-width` (50%), `--ee-home-art-height` (68%), and `--ee-home-art-duration` (8s).
+Episode artwork scrolls with the page; native series art is disabled on landscape detail pages, with black as the missing-image fallback. Movie and series artwork uses CSS scroll-driven animation where supported, and solid secondary sections otherwise. The non-detail shell uses an Embymalism-inspired four-corner grayscale root gradient, a separate translucent black overlay and masked top-right native artwork. The zoom animation respects reduced-motion settings; artwork retains a configurable blur (`--ee-home-art-blur`, default 8px) even with reduced motion. Adjust `--ee-home-shade-top` and `--ee-home-shade-bottom` (defaults .45 and .50), `--ee-home-art-width` (50%), `--ee-home-art-height` (68%), and `--ee-home-art-duration` (8s).
 
 See [core/tokens.css](core/tokens.css) and [palettes/oled.css](palettes/oled.css) for the complete definitions.
 
