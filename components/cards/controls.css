@@ -49,3 +49,20 @@
  html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton :is(.md-icon,.cardOverlayButtonIcon) {font-size:var(--ee-card-secondary-icon-size)!important;}
  html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer :is(.checkboxOutline,.checkboxLabel) {border-radius:var(--ee-radius-xs)!important;}
 }
+
+/* Cosmetic polish only: leave native checked state and event handling intact. */
+@media (hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer:has(input[type="checkbox"]:not(:checked)):not(.checked):not([aria-checked="true"]) {
+  background-color:transparent!important;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer input[type="checkbox"]:not(:checked) + .checkboxLabel:before,
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer:has(input[type="checkbox"]:not(:checked)) .checkboxOutline {
+  background:var(--ee-card-select-bg)!important;
+  border:1px solid var(--ee-card-select-border)!important;
+  box-sizing:border-box;
+ }
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton,
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton :is(.md-icon,.cardOverlayButtonIcon) {
+  text-shadow:0 1px 3px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.65);
+ }
+}

@@ -22,7 +22,7 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.14"; }
+:root { --ee-version: "0.1.15"; }
 
 :root {
  --ee-detail-director-display: none;
@@ -80,4 +80,10 @@
  --ee-card-secondary-bg:transparent;
  --ee-card-secondary-color:var(--ee-contrast);
  --ee-card-secondary-size:2rem;
+}
+
+:root {
+ --ee-card-select-bg:rgba(0,0,0,.55);
+ --ee-card-select-border:rgba(255,255,255,.85);
+ --ee-card-count-padding:.35em;
 }

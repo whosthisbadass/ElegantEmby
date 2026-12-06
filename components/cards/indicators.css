@@ -25,3 +25,10 @@ html:not(.layout-tv) .cardImageContainer :is(.missingIndicator,.unairedIndicator
 }
 html:not(.layout-tv) .countIndicator:not(.cardImageContainer *) {background:var(--ee-surface)!important;color:var(--ee-text)!important;}
 html:not(.layout-tv) .listItemPlayedIndicator.playedIndicator {background:var(--ee-play)!important;color:var(--ee-inverse)!important;}
+
+/* Let multi-digit episode counts expand without changing corner anchoring. */
+html:not(.layout-tv) .cardImageContainer .countIndicator {
+ width:auto;max-width:100%;box-sizing:border-box;
+ padding-inline:var(--ee-card-count-padding);
+ white-space:nowrap;
+}
