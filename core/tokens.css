@@ -22,7 +22,7 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.11"; }
+:root { --ee-version: "0.1.12"; }
 
 :root {
  --ee-detail-director-display: none;
@@ -60,7 +60,8 @@
 
 :root {
  --ee-card-hover-outline:var(--ee-accent);
- --ee-card-glow-strength:25%;
+ --ee-card-glow-strength:35%;
+ --ee-card-glow-radius:12px;
  --ee-card-count-bg:var(--ee-accent);
  --ee-card-indicator-strength:80%;
  --ee-card-indicator-opacity:.8;

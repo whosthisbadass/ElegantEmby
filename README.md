@@ -5,7 +5,7 @@ A modular CSS theme for Emby Web, inspired by the visual language of [ElegantFin
 ElegantEmby brings an OLED grayscale palette with green accents, rounded components, cinematic media pages and consistent typography to Emby without replacing its native interface.
 
 > [!NOTE]
-> **v0.1.11 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
+> **v0.1.12 — Experimental.** Designed for self-hosted Emby Web 4.10.x. Live browser compatibility and visual parity are still being validated.
 
 ## Features
 
@@ -64,7 +64,8 @@ ElegantEmby is designed to be customized through CSS variables. Add overrides **
 | `--ee-card-radius` | `0.5em` | Card corner radius |
 | `--ee-card-scale` | `1.02` | Card hover scale |
 | `--ee-card-hover-outline` | `var(--ee-accent)` | Card hover outline |
-| `--ee-card-glow-strength` | `25%` | Hover glow intensity |
+| `--ee-card-glow-strength` | `35%` | Hover glow intensity |
+| `--ee-card-glow-radius` | `12px` | Hover glow radius |
 | `--ee-card-progress-height` | `5px` | Artwork progress height |
 | `--ee-detail-gap` | `1.5rem` | Detail section spacing |
 | `--ee-person-radius` | `50%` | Cast portrait radius |

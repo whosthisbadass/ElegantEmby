@@ -2,3 +2,25 @@
 html:not(.layout-tv) .detailsListItem{border-radius:var(--ee-radius-sm);border-bottom:var(--ee-border-width) solid var(--ee-divider);}
 html:not(.layout-tv) .listItemImage-backdrop{border-radius:var(--ee-radius-sm);}
 html:not(.layout-tv) .itemNextUpSection{background:transparent;border:0;border-radius:var(--ee-radius-lg);padding:0;}
+
+/* Emby's custom season action sheet uses an empty native select.
+   Preserve its visible label and native event handling. */
+html:not(.layout-tv) .itemView .detailSelectSeasonContainer:not(.hide):not([hidden]) {
+ width:auto!important;min-width:max-content!important;max-width:100%;
+ flex:0 0 auto!important;align-items:center;
+}
+html:not(.layout-tv) .itemView .detailSelectSeasonContainer .selectLabel-inline {
+ display:inline-flex;align-items:center;width:auto!important;
+ min-width:max-content;gap:.5em;
+}
+html:not(.layout-tv) .itemView .detailSelectSeasonContainer .selectLabelText-inline {
+ width:auto!important;min-width:max-content!important;
+ flex-shrink:0;white-space:nowrap;color:var(--ee-text);
+}
+html:not(.layout-tv) .itemView .detailSelectSeasonContainer .emby-select-wrapper-inline {
+ width:auto!important;min-width:2.75em;flex-shrink:0;
+}
+html:not(.layout-tv) .itemView .detailSelectSeasonContainer .detailSelectSeason {
+ color:var(--ee-text);background-color:var(--ee-surface);
+ border-radius:var(--ee-radius-sm);min-width:2.75em;
+}
