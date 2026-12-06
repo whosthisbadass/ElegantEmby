@@ -5,3 +5,29 @@ html:not(.layout-tv) .sectionTitleMoreIcon{opacity:.75;}
 
 html:not(.layout-tv) .sectionTitle {font-weight:600;font-size:1.2em;}
 html:not(.layout-tv) .sectionTitleContainer {margin-block:.8em .5em;}
+
+/* Embymalism-inspired top-right artwork, restricted to non-item views.
+   Keep Emby's native backdrop stacking and image lifecycle. */
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage {
+ position:fixed!important;top:0!important;right:0!important;left:auto!important;inset-inline-start:auto!important;
+ width:var(--ee-home-art-width,50%)!important;height:var(--ee-home-art-height,68%)!important;
+ object-fit:cover!important;object-position:top center!important;background-position:top center!important;
+ mask-image:linear-gradient(to right,transparent 0%,#000 40%),linear-gradient(to top,transparent 0%,#000 40%);
+ mask-composite:intersect;
+ -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 40%),linear-gradient(to top,transparent 0%,#000 40%);
+ -webkit-mask-composite:source-in;
+ pointer-events:none;transform-origin:60% 25%;
+}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage.displayingBackdropImage {
+ animation:ee-home-art-reveal var(--ee-home-art-duration,8s) ease-in-out forwards;
+}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage:not(.displayingBackdropImage) {
+ opacity:0!important;visibility:hidden!important;animation:none!important;
+}
+@keyframes ee-home-art-reveal {
+ from {transform:scale(1);filter:blur(8px);}
+ to {transform:scale(var(--ee-home-art-zoom,1.2));filter:blur(0);}
+}
+@media(prefers-reduced-motion:reduce) {
+ html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backdropContainer .backdropImage.displayingBackdropImage {animation:none!important;transform:none!important;filter:none!important;}
+}

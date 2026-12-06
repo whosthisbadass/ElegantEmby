@@ -24,7 +24,16 @@ html:not(.layout-tv) ::selection {background:var(--ee-accent);color:var(--ee-con
 
 
 html:not(.layout-tv) {background:var(--ee-bg)!important;}
-/* Keep native artwork below the translucent four-corner gradient. */
+
+/* Root gradient and artwork overlay are independent layers. */
+html:not(.layout-tv):not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) {background:var(--ee-shell-background,var(--ee-bg)) fixed!important;}
 html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer:not(.backgroundContainer-transparent) {
- background:var(--ee-shell-background)!important;
+ background:linear-gradient(77deg,rgba(0,0,0,var(--ee-home-shade-top,.45)) 0%,rgba(0,0,0,var(--ee-home-shade-bottom,.50)) 100%)!important;
+}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer.withBackdrop:not(.backgroundContainer-transparent) {
+ backdrop-filter:saturate(var(--ee-home-art-saturation,1.5));
+ -webkit-backdrop-filter:saturate(var(--ee-home-art-saturation,1.5));
+}
+html:not(.layout-tv) body:not(:has(.itemView.view-item-item:not(.page-hidden):not(.hide):not([hidden]))) .backgroundContainer.backgroundContainer-transparent {
+ background:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
 }
