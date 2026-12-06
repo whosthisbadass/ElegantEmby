@@ -3,12 +3,13 @@
  html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary {
   position:absolute!important;inset:50% auto auto 50%!important;
   transform:translate(-50%,-50%)!important;
-  width:var(--ee-card-play-size);height:var(--ee-card-play-size);
-  min-width:var(--ee-card-play-size);min-height:var(--ee-card-play-size);
+  width:var(--ee-card-play-size)!important;height:var(--ee-card-play-size)!important;
+  min-width:var(--ee-card-play-size)!important;min-height:var(--ee-card-play-size)!important;
+  max-width:none!important;max-height:none!important;margin:0!important;
   display:inline-flex;align-items:center;justify-content:center;
   box-sizing:border-box;padding:0;border-radius:50%!important;
   background:var(--ee-card-play-bg)!important;color:var(--ee-card-play-color)!important;
-  border:1px solid var(--ee-card-play-color);font-size:1.45rem!important;
+  border:1px solid var(--ee-card-play-color);font-size:var(--ee-card-play-icon-size)!important;
   box-shadow:0 4px 12px rgba(0,0,0,.35);z-index:2;
  }
  html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary:hover {
@@ -26,7 +27,7 @@
   background:var(--ee-card-secondary-bg)!important;color:var(--ee-card-secondary-color)!important;
   border-radius:50%;width:var(--ee-card-secondary-size);height:var(--ee-card-secondary-size);
   min-width:var(--ee-card-secondary-size);padding:0;box-sizing:border-box;
-  text-shadow:0 1px 4px #000;
+  text-shadow:0 1px 4px #000;font-size:var(--ee-card-secondary-icon-size);
  }
  html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton:hover {
   background:var(--ee-accent)!important;color:var(--ee-inverse)!important;
@@ -35,10 +36,16 @@
  html:not(.layout-tv) .cardOverlayContainer button[is="emby-playstatebutton"] {display:var(--ee-card-watched-display);}
  html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer {
   top:var(--ee-card-control-inset);left:var(--ee-card-control-inset);
-  border-radius:var(--ee-radius-xs);z-index:2;
+  border-radius:var(--ee-radius-xs)!important;z-index:2;
  }
- html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer .checkboxLabel:before {
-  border-radius:var(--ee-radius-xs);
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer :is(.checkboxLabel,.checkboxOutline,.checkboxLabelText):before {
+  border-radius:var(--ee-radius-xs)!important;
  }
 }
 /* Leave native multi-select state and checked indicators intact. */
+
+@media (hover:hover) and (pointer:fine) {
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayFab-primary :is(.md-icon,.cardOverlayButtonIcon) {font-size:var(--ee-card-play-icon-size)!important;line-height:1;}
+ html:not(.layout-tv) .cardOverlayContainer .cardOverlayButton-br .cardOverlayButton :is(.md-icon,.cardOverlayButtonIcon) {font-size:var(--ee-card-secondary-icon-size)!important;}
+ html:not(.layout-tv) .cardOverlayContainer .chkCardSelectContainer :is(.checkboxOutline,.checkboxLabel) {border-radius:var(--ee-radius-xs)!important;}
+}

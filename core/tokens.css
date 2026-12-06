@@ -22,7 +22,7 @@
  --ee-card-control-inset: .65em;
 }
 
-:root { --ee-version: "0.1.13"; }
+:root { --ee-version: "0.1.14"; }
 
 :root {
  --ee-detail-director-display: none;
@@ -70,7 +70,9 @@
 }
 
 :root {
- --ee-card-play-size:3.35rem;
+ --ee-card-play-size:4rem;
+ --ee-card-play-icon-size:1.8rem;
+ --ee-card-secondary-icon-size:1.4rem;
  --ee-card-play-bg:rgba(0,0,0,.62);
  --ee-card-play-color:var(--ee-contrast);
  --ee-card-play-hover-bg:var(--ee-accent);
